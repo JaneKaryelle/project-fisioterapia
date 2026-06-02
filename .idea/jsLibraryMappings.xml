@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavaScriptLibraryMappings">
+    <excludedPredefinedLibrary name="Fisioterapia/Fisioterapia/Fisioterapia - Copia/Fisioterapia/frontend/node_modules" />
+    <excludedPredefinedLibrary name="Fisioterapia/Fisioterapia/Fisioterapia/frontend/node_modules" />
+    <excludedPredefinedLibrary name="Fisioterapia/Fisioterapia/frontend/node_modules" />
+  </component>
+</project>

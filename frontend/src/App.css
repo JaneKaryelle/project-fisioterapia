@@ -1,0 +1,206 @@
+/* Estilos Gerais e Cores de Fundo */
+body {
+  background-color: #fce4e4; /* Fundo levemente avermelhado para destacar a ficha branca */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.ficha-form {
+  background-color: #ffffff; /* Fundo da ficha */
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 25px rgba(211, 47, 47, 0.15); /* Sombra sutil avermelhada */
+}
+
+/* Cabeçalho */
+.cabecalho {
+  background-color: #d32f2f; /* Vermelho principal */
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-radius: 12px 12px 0 0;
+  margin: -30px -30px 25px -30px;
+}
+
+.cabecalho h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.campo-data {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.campo-data input {
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 3px 5px;
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+}
+
+
+
+/* Deixa o ícone do calendário branco no Chrome/Edge */
+::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+h3 {
+  color: #b71c1c; /* Vermelho escuro para os títulos de seção */
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Estrutura dos Campos de Input */
+.campo {
+  background-color: #ffffff;
+  border: 1px solid #ffcdd2;
+  border-radius: 8px;
+  padding: 12px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Força todo o conteúdo do campo para a esquerda */
+  text-align: left; /* Garante que o texto comece da esquerda */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Efeito ao clicar no campo */
+.campo:focus-within {
+  border-color: #d32f2f;
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+}
+
+.campo label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #d32f2f;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+  text-align: left; /* Reforça o alinhamento do texto da label */
+}
+
+.campo input[type="text"],
+.campo input[type="number"],
+.campo input[type="date"],
+.campo input[type="email"],
+.campo input[type="tel"] {
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #ef9a9a;
+  padding: 5px 0;
+  font-size: 1rem;
+  color: #333;
+  outline: none;
+  transition: border-bottom-color 0.3s;
+  width: 100%; /* Faz a linha ir de ponta a ponta na caixinha */
+  text-align: left; /* Faz o texto digitado começar da esquerda */
+}
+
+.campo input:focus {
+  border-bottom: 2px solid #d32f2f; /* Linha fica mais forte ao digitar */
+}
+
+/* Ajuste dos Radio Buttons (Sexo) */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 5px;
+  align-items: center;
+  flex: 1; /* Preenche o espaço para centralizar verticalmente */
+}
+
+.radio-group label {
+  color: #333; /* Sobrescreve o vermelho da label principal */
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin: 0;
+}
+
+/* Configuração dos Grids (Modo Computador) */
+.linha-unica, .linha-dupla, .linha-tres-campos {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.linha-unica { grid-template-columns: 1fr; }
+.linha-dupla { grid-template-columns: 1fr 1fr; }
+/* Ajustei a proporção para ficar fiel à imagem (Data maior, idade menor) */
+.linha-tres-campos { grid-template-columns: 1.2fr 0.8fr 1.5fr; }
+
+.btn-salvar {
+  background-color: #d32f2f; /* Botão vermelho */
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-top: 20px;
+  width: 100%;
+  transition: background-color 0.2s;
+  text-transform: uppercase;
+}
+
+.btn-salvar:hover {
+  background-color: #b71c1c; /* Vermelho mais escuro no hover */
+}
+
+/* 📱 RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .linha-dupla, .linha-tres-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .radio-group {
+    padding-bottom: 5px;
+  }
+}
+
+html, body, #root {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  width: 100%;
+  max-width: 100%; /* Remove limites do Vite, se existirem */
+}
